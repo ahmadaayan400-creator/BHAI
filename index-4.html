@@ -1,0 +1,15 @@
+<!DOCTYPE html><html><head><meta charset='UTF-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Luv U Janu</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}body{height:100vh;display:flex;justify-content:center;align-items:center;overflow:hidden;background:linear-gradient(135deg,#ffd6ec,#ff9ccc);font-family:Georgia,serif}
+.e{position:fixed;top:-10vh;font-size:28px;opacity:.18;animation:f linear infinite;z-index:0}
+@keyframes f{to{transform:translateY(120vh) rotate(360deg)}}
+.card{position:relative;z-index:2;padding:40px;border:2px solid #a300ff;border-radius:24px;background:rgba(255,255,255,.12);backdrop-filter:blur(14px);box-shadow:0 0 10px #a300ff,0 0 30px #a300ff}
+h1{position:relative;color:#ff3030;font-size:min(6vw,52px);text-align:center;text-shadow:0 0 8px #ff5fd2,0 0 18px #ff5fd2,0 0 34px #ff5fd2}
+h1:before{content:attr(data-t);position:absolute;left:0;right:0;top:100%;transform:scaleY(-1);opacity:.16;filter:blur(2px)}
+h1:after{content:'';position:absolute;top:0;left:-120%;width:35%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.85),transparent);transform:skewX(-20deg);animation:s 4s linear infinite}
+@keyframes s{to{left:140%}}
+</style></head><body>
+<div class='card'><h1 data-t='❤️ 𝕸𝖊𝖗𝖆 𝕭𝖍𝖆𝖎 𝕿𝖚 𝕸𝖊𝖗𝖎 𝕵𝖆𝖆𝖓 ❤️ 💋 𝕷𝖚𝖛 𝖀 𝕵𝖆𝖓𝖚 💋'>❤️ 𝕸𝖊𝖗𝖆 𝕭𝖍𝖆𝖎 𝕿𝖚 𝕸𝖊𝖗𝖎 𝕵𝖆𝖆𝖓 ❤️<br>💋 𝕷𝖚𝖛 𝖀 𝕵𝖆𝖓𝖚 💋</h1></div>
+<script>
+let em=['😘','❤️','🫶','👀','💋'];for(let i=0;i<40;i++){let d=document.createElement('div');d.className='e';d.textContent=em[Math.floor(Math.random()*em.length)];d.style.left=Math.random()*100+'vw';d.style.animationDuration=(8+Math.random()*6)+'s';d.style.animationDelay=(-Math.random()*10)+'s';document.body.appendChild(d);}
+</script></body></html>
